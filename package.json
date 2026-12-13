@@ -1,0 +1,13 @@
+{
+  "name": "employee-management",
+  "version": "1.0.0",
+  "description": "Employee Management Application using TypeScript modules, types and decorators",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "tsc && node dist/main.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
